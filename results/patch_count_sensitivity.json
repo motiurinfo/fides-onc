@@ -1,0 +1,8 @@
+{
+  "patches": 128,
+  "fold": 0,
+  "mean_patches_per_patient": 127.203125,
+  "c_index": 0.6555683122847302,
+  "mean_attn_entropy": 0.9999946898929813,
+  "reused_32patch_model": true
+}

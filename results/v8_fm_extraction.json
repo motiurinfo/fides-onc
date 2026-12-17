@@ -1,0 +1,8 @@
+{
+  "encoder": "phikon_v2",
+  "dim": 1024,
+  "minutes": 0.013824792702992757,
+  "usable_wsi_rate": 0.9313264489173889,
+  "same_usable_patients_as_swav": true,
+  "same_patch_counts_as_swav": true
+}

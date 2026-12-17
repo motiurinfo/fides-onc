@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "FIDES-Onc: a trustworthiness audit for multimodal survival models"
+type: software
+license: MIT
+date-released: 2026-12-16
+authors:
+  - family-names: Rahman
+    given-names: Sheikh Shah Mohammad Motiur
+    orcid: "https://orcid.org/0000-0001-5278-5186"
+    affiliation: "Université de Montréal"
+  - family-names: Uddin
+    given-names: Md Aftab
+    orcid: "https://orcid.org/0009-0005-6347-5569"
+  - family-names: Gaber
+    given-names: Jaafar
+    orcid: "https://orcid.org/0000-0003-4356-6760"

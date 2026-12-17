@@ -1,0 +1,6 @@
+feature,mean_abs_shap,modality
+age_at_initial_pathologic_diagnosis,0.01544932,Clinical
+wsi_pca_20,0.010577901,WSI
+wsi_pca_29,0.0058062505,WSI
+wsi_pca_11,0.004384216,WSI
+wsi_pca_24,0.003892922,WSI

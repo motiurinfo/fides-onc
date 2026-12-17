@@ -1,0 +1,27 @@
+{
+  "minutes_total": 61.451601429780325,
+  "foundation_encoder": "phikon_v2",
+  "coxph_pooled_c": 0.7002655796430115,
+  "positive_control_pass_rate": {
+    "null/xgb_pca/vs_coxph": 0.0,
+    "null/xgb_pca/vs_xgb_clin": 0.0,
+    "null/xattn/vs_coxph": 0.0,
+    "null/abmil/vs_coxph": 0.0,
+    "global/xgb_pca/vs_coxph": 0.0,
+    "global/xgb_pca/vs_xgb_clin": 0.3333333333333333,
+    "global/xattn/vs_coxph": 0.0,
+    "global/abmil/vs_coxph": 0.6666666666666666,
+    "global_50ev/xgb_pca/vs_coxph": 0.6666666666666666,
+    "global_50ev/xgb_pca/vs_xgb_clin": 1.0,
+    "global_50ev/xattn/vs_coxph": 1.0,
+    "global_50ev/abmil/vs_coxph": 1.0,
+    "local/xgb_pca/vs_coxph": 0.3333333333333333,
+    "local/xgb_pca/vs_xgb_clin": 0.3333333333333333,
+    "local/xattn/vs_coxph": 0.3333333333333333,
+    "local/abmil/vs_coxph": 0.3333333333333333,
+    "local_50ev/xgb_pca/vs_coxph": 0.3333333333333333,
+    "local_50ev/xgb_pca/vs_xgb_clin": 1.0,
+    "local_50ev/xattn/vs_coxph": 0.3333333333333333,
+    "local_50ev/abmil/vs_coxph": 1.0
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "SwAV/xattn": [
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ],
+  "none/imagefree": [
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ],
+  "SwAV/meanpool": [
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ],
+  "SwAV/abmil": [
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ],
+  "phikon_v2/meanpool": [
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ],
+  "phikon_v2/abmil": [
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ],
+  "phikon_v2/xattn": [
+    {
+      "embed_dim": 64,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ]
+}

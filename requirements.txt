@@ -1,0 +1,14 @@
+# Versions of the reported run (Kaggle, Python 3.12.13). scikit-learn must be 1.8.0 for identical folds.
+torch==2.10.0
+torchvision
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.8.0
+xgboost==3.2.0
+lifelines==0.30.3
+scikit-survival
+shap
+matplotlib
+openslide-python
+transformers
+nbformat

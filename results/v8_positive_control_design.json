@@ -1,0 +1,45 @@
+{
+  "sd_clinical_lp": 0.5551083380454298,
+  "corr_global_vs_clinical_lp": 0.042244780887459824,
+  "corr_local_vs_clinical_lp": -0.042615718515952784,
+  "corr_local_max_vs_patch_mean": 0.8820561623224596,
+  "site_r2_global": 0.07783026395196466,
+  "site_r2_local": 0.1375343662787277,
+  "gamma": 0.7,
+  "sim_pc": 1,
+  "weibull_shape": 1.2,
+  "scenarios": [
+    [
+      "null",
+      null,
+      0.0,
+      0.14
+    ],
+    [
+      "global",
+      "global",
+      0.7,
+      0.14
+    ],
+    [
+      "global_50ev",
+      "global",
+      0.7,
+      0.5
+    ],
+    [
+      "local",
+      "local",
+      0.7,
+      0.14
+    ],
+    [
+      "local_50ev",
+      "local",
+      0.7,
+      0.5
+    ]
+  ],
+  "reps": 3,
+  "n_boot": 1000
+}
