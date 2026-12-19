@@ -1,0 +1,5 @@
+{
+  "same_usable_patients": true,
+  "median_cosine_first32_vs_v8": 0.9999999403953552,
+  "min_cosine_first32_vs_v8": 0.9657493233680725
+}

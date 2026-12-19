@@ -1,0 +1,23 @@
+{
+  "python": "3.12.13",
+  "torch": "2.10.0+cu128",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "sklearn": "1.8.0",
+  "xgboost": "3.2.0",
+  "tifffile": "2026.3.3",
+  "seed": 42,
+  "seeds": [
+    42,
+    1,
+    7,
+    13,
+    99
+  ],
+  "encoder": "phikon_v2",
+  "gbm_max_patches": 256,
+  "brca_max_patches": 256,
+  "n_boot": 2000,
+  "gpu": "Tesla T4",
+  "hours_used": 7.997354823682043
+}

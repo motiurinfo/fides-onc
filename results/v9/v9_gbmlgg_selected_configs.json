@@ -1,0 +1,130 @@
+{
+  "imagefree": [
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ],
+  "meanpool": [
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ],
+  "abmil": [
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ],
+  "xattn": [
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.4,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 32,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    },
+    {
+      "embed_dim": 64,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "n_heads": 2
+    }
+  ]
+}

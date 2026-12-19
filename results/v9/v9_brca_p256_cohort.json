@@ -1,0 +1,52 @@
+{
+  "cohort": "brca_p256",
+  "n": 1063,
+  "events": 149,
+  "event_rate": 0.14016933207902163,
+  "sites": 40,
+  "clinical_features": 23,
+  "feature_names": [
+    "age_at_initial_pathologic_diagnosis",
+    "lymph_node_examined_count",
+    "tissue_prospective_collection_indicator_YES_True",
+    "radiation_therapy_NO_True",
+    "breast_carcinoma_surgical_procedure_name_Lumpectomy_True",
+    "breast_carcinoma_surgical_procedure_name_Other_True",
+    "breast_carcinoma_surgical_procedure_name_Simple_Mastectomy_True",
+    "menopause_status_Indeterminate__neither_Pre_or_Postmenopausal__True",
+    "menopause_status_Pre___6_months_since_LMP_AND_no_prior_bilateral_ovariectomy_AND_not_on_estrogen_replacement__True",
+    "pathologic_T_T1_True",
+    "pathologic_T_T3_True",
+    "pathologic_T_T4_True",
+    "pathologic_T_TX_True",
+    "pathologic_N_N1_True",
+    "pathologic_N_N2_True",
+    "pathologic_N_N3_True",
+    "pathologic_N_NX_True",
+    "pathologic_M_M1_True",
+    "pathologic_M_MX_True",
+    "pathologic_stage_Stage_I_True",
+    "pathologic_stage_Stage_III_True",
+    "pathologic_stage_Stage_IV_True",
+    "pathologic_stage_Stage_X_True"
+  ],
+  "median_followup_days": 867.0,
+  "usable_wsi_rate": 0.9313264489173889,
+  "patches_per_patient_mean": 227.50808080808082,
+  "patches_per_patient_median": 256.0,
+  "patches_per_patient_min": 50,
+  "site_fold_test_n": [
+    213,
+    213,
+    213,
+    212,
+    212
+  ],
+  "site_fold_test_events": [
+    49,
+    23,
+    16,
+    40,
+    21
+  ]
+}

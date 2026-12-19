@@ -1,0 +1,37 @@
+{
+  "cohort": "gbmlgg",
+  "n": 876,
+  "events": 445,
+  "event_rate": 0.5079908675799086,
+  "sites": 41,
+  "clinical_features": 8,
+  "feature_names": [
+    "age",
+    "grade_G3",
+    "sex_male",
+    "race_other_or_unknown",
+    "race_white",
+    "histology_glioblastoma",
+    "histology_oligoastrocytoma",
+    "histology_oligodendroglioma"
+  ],
+  "median_followup_days": 513.5,
+  "usable_wsi_rate": 0.9977169036865234,
+  "patches_per_patient_mean": 254.14530892448514,
+  "patches_per_patient_median": 256.0,
+  "patches_per_patient_min": 19,
+  "site_fold_test_n": [
+    176,
+    175,
+    175,
+    175,
+    175
+  ],
+  "site_fold_test_events": [
+    41,
+    92,
+    110,
+    123,
+    79
+  ]
+}
